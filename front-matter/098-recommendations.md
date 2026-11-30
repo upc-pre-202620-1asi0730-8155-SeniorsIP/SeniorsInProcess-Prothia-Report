@@ -1,22 +1,46 @@
 ### Recomendaciones
 
-1. Continuar la implementación de Prothia priorizando las funcionalidades que aparecieron con mayor frecuencia e importancia durante el needfinding, especialmente el seguimiento de planes de rehabilitación, visualización de datos biomecánicos, generación de alertas y gestión del mantenimiento preventivo de las prótesis.
+Con base en la culminación del ciclo de vida del proyecto **Prothia**, los resultados obtenidos en las validaciones con usuarios reales y la consolidación de la arquitectura de software desplegada en producción, el equipo **SeniorsInProcess** formula las siguientes recomendaciones estratégicas y técnicas orientadas al **Roadmap** de evolución de los productos digitales y a la sostenibilidad del modelo de negocio:
 
-2. Implementar en los siguientes sprints la primera versión funcional de la Web Application manteniendo el acceso diferenciado por roles definido en los requisitos y en la arquitectura, de manera que pacientes, profesionales clínicos y técnicos ortopédicos accedan únicamente a la información y funciones correspondientes a sus responsabilidades.
+#### 1. Roadmap de Producto y Evolución Funcional
 
-3. Desarrollar progresivamente el RESTful API y la persistencia de datos respetando los Bounded Contexts, componentes, clases y esquemas definidos durante el diseño técnico, evitando introducir dependencias innecesarias entre responsabilidades de dominio.
+1. **Integración con Hardware IoT de Sensores Biomecánicos Reales:**  
+   Se recomienda avanzar en el roadmap técnico desde las pruebas de telemetría controlada hacia la integración directa con Unidades de Medición Inercial (IMU) comerciales y plantillas baropodométricas instrumentadas mediante protocolos de comunicación inalámbrica como Web Bluetooth API o WebSockets de baja latencia hacia el Bounded Context de *Monitoring*. Esto permitirá la captura desatendida y continua de ángulos sagitales, cadencia y simetría durante las actividades cotidianas del paciente.
 
-4. Realizar pruebas de usabilidad con usuarios representativos de los tres segmentos antes de considerar definitivas las interfaces desarrolladas en Figma. Estas pruebas deben permitir comprobar especialmente la facilidad para interpretar dashboards, consultar progreso, identificar alertas y acceder a información relacionada con mantenimiento.
+2. **Desarrollo de Aplicación Móvil Nativa / PWA con Soporte Offline:**  
+   Para optimizar la experiencia del segmento de pacientes amputados, se sugiere desarrollar una versión móvil dedicada (PWA o aplicación nativa en Flutter/React Native) que complemente el portal web actual. Dicha aplicación debe incorporar sincronización fuera de línea (*offline-first*) para almacenar registros de marcha en zonas con conectividad intermitente y emitir notificaciones push para recordatorios de ejercicios terapéuticos y alertas de sobrecarga mecánica.
 
-5. Durante las siguientes entregas, ejecutar las entrevistas de validación y evaluaciones heurísticas necesarias para contrastar las Hypothesis Statements y los criterios de éxito definidos durante Lean UX. Los resultados deberán utilizarse para corregir assumptions que no coincidan con el comportamiento observado de los usuarios.
+3. **Incorporación de Modelos de Inteligencia Artificial y Analítica Predictiva:**  
+   Se recomienda integrar en el Bounded Context de *Analytics* algoritmos de aprendizaje automático (*machine learning*) entrenados con series temporales de marcha. Esto permitirá detectar tempranamente desviaciones posturales compensatorias antes de que generen dolor residual en el muñón, así como predecir la curva de fatiga y desgaste estructural de las prótesis en el módulo de *Workshop*, recomendando intervalos de mantenimiento preventivo dinámicos.
 
-6. Validar progresivamente la forma en que se obtendrán y procesarán los datos biomecánicos, comenzando con datos controlados o simulados cuando sea necesario y posteriormente comprobando la integración con sensores compatibles, debido a que la disponibilidad y precisión de esta información representa una parte esencial de la propuesta de valor de Prothia.
+4. **Atención a Mejoras Específicas Detectadas en Validaciones Heurísticas:**  
+   Con base en el feedback de los fisioterapeutas y ortoprotesistas entrevistados, se recomienda priorizar en el siguiente release:
+   * Funcionalidad de exportación directa de reportes clínicos individuales en formato PDF con firma digital para adjuntar a la historia clínica hospitalaria física.
+   * Canales de comunicación enriquecida en el Bounded Context de *Communication*, permitiendo el envío de notas de voz cortas y fotografías de lesiones dérmicas en el muñón directamente al terapeuta tratante.
 
-7. Mantener durante el desarrollo las prácticas de control de versiones establecidas para el proyecto, utilizando ramas de trabajo, mensajes de Conventional Commits y versiones identificables para facilitar la revisión de la participación del equipo y la trazabilidad entre requisitos, implementación y entregas.
+#### 2. Seguridad, Gobernanza y Cumplimiento Normativo en Salud
 
-8. Utilizar la Landing Page desplegada como primer canal para presentar la propuesta de valor y captar interés de clínicas y centros ortopédicos, pero evitar utilizar su publicación como evidencia de validación del producto completo, debido a que las principales funciones de Prothia todavía requieren implementación y evaluación con usuarios reales.
+5. **Alineamiento con Estándares Internacionales de Privacidad Médica (HIPAA / GDPR):**  
+   Al tratarse de una solución que gestiona datos de salud altamente sensibles e historiales biomecánicos, se recomienda implementar cifrado a nivel de campo (*column-level encryption*) en las tablas de pacientes y sesiones de marcha en la base de datos relacional. Asimismo, se debe formalizar una auditoría periódica de cumplimiento basada en HIPAA (Health Insurance Portability and Accountability Act) y normativas locales de protección de datos personales en salud.
 
-9. Actualizar las conclusiones en cada entrega incorporando únicamente nueva evidencia obtenida durante el desarrollo y la validación. De esta manera, las conclusiones actuales de AV1 podrán contrastarse posteriormente con los resultados de la Web Application, Web Services, entrevistas de validación y versión final del producto.
+6. **Fortalecimiento del Bounded Context IAM y Autenticación Multifactor (MFA):**  
+   Se sugiere robustecer el módulo de identidad integrando autenticación de dos factores (2FA / MFA vía TOTP) para los perfiles administrativos y clínicos, así como habilitar mecanismos de federación de identidades (SAML 2.0 / OpenID Connect) que faciliten el inicio de sesión único (Single Sign-On - SSO) en redes de clínicas y hospitales asociados.
+
+#### 3. Escalabilidad Cloud e Infraestructura Tecnológica
+
+7. **Consolidación en el Ecosistema de Amazon Web Services (AWS):**  
+   Tras el exitoso despliegue del frontend en **AWS Amplify**, se recomienda migrar progresivamente el backend RESTful en ASP.NET Core desde Render hacia **Amazon ECS (Elastic Container Service)** con AWS Fargate y la base de datos MySQL hacia **Amazon RDS for MySQL** multi-AZ dentro de la misma Virtual Private Cloud (VPC). Esto reducirá la latencia de red entre capas, garantizará respaldos automatizados con tolerancia a desastres y optimizará los costos operativos bajo un modelo de consumo elástico.
+
+8. **Monitoreo Proactivo y Observabilidad de Servicios Cloud:**  
+   Implementar herramientas de observabilidad distribuida como Amazon CloudWatch y AWS X-Ray para rastrear los tiempos de respuesta de las APIs, la latencia en la ingesta de telemetría y generar alarmas automáticas ante degradaciones de servicio o picos de tráfico en la Web Application.
+
+#### 4. Estrategia de Pilotaje Clínico y Go-to-Market
+
+9. **Despliegue de Pilotos Clínicos Controlados en Entornos Reales:**  
+   Se aconseja ejecutar acuerdos piloto formales con 3 a 5 centros de rehabilitación y talleres ortopédicos durante un periodo de 3 a 6 meses. Este pilotaje permitirá medir en condiciones reales las métricas de éxito del modelo Lean UX: tasa de resolución de alertas críticas en menos de 48 horas, frecuencia de uso semanal por paciente y porcentaje de renovación de licencias anuales por clínica.
+
+10. **Refinamiento de la Estrategia de Monetización y Onboarding Institucional:**  
+    Implementar asistentes de incorporación guiada (*onboarding wizards*) en la Web Application para que las clínicas puedan registrar su personal, importar lotes de pacientes y configurar prótesis sin requerir asistencia técnica presencial, facilitando la conversión desde la Landing Page hacia planes de suscripción activos.
 
 
 ### Video About-the-Team
