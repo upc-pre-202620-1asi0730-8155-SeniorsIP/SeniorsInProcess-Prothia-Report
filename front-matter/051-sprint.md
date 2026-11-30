@@ -49,7 +49,7 @@ Para organizar el flujo de trabajo, las tareas se gestionaron mediante **Trello*
 
 **Enlace del tablero de Trello:** 
 
-https://trello.com/invite/b/6aabb55b023122d8fe598ee0/ATTI98b4a9da9fc821f35855872e0885a87cFED1E6E2/seniorsinprocess-prothia-sprint-1
+https://tinyurl.com/2z63xtwy
 
 
 ### 5.2.1.4. Development Evidence for Sprint Review 
@@ -73,9 +73,9 @@ Capturas de pantalla de la Landing Page implementada en vistas Desktop y Mobile,
 ![Landing Page - Mobile](../assets/Execution-Evidence-LandingMobile.png)
 
 
-link de la landing: https://upc-pre-202620-1asi0730-8155-seniorsip.github.io/SeniorsInProcess-Prothia-LandingPage/
+link de la landing: https://tinyurl.com/mpu69fp3
 
-link del video: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202421065_upc_edu_pe/IQDNRf7YFyx2S7sfhe8y7z-aAemJubaEn3IlURxzwNnz_MM?e=NuhSGo
+link del video: https://tinyurl.com/5aebtwu5
 
 ### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
@@ -159,7 +159,7 @@ El objetivo principal del Sprint 2 es poner en operación la primera versión de
 
 **Enlace del tablero de Trello:**  
 
-https://trello.com/invite/b/6a3482081843e32dea421094/ATTI18eefa82ccf88b07429958c3ca4d886e7D9A78CB/sprint-2-prothia
+https://tinyurl.com/d3rj6kvc
 
 
 | **Story Id** | **User Story Title** | **Task Id** | **Task Title** | **Task Description** | **Story point** | **Assigned** | **Status** |
@@ -249,7 +249,7 @@ En esta sección se presentan las evidencias de ejecución de la aplicación web
 
 *   **Aplicación Web Desplegada (Prothia Frontend):** https://prothia-web-app-7003f.web.app/
 
-*   **Landing Page Desplegada (v2.0):** https://upc-pre-202620-1asi0730-8155-seniorsip.github.io/SeniorsInProcess-Prothia-LandingPage/
+*   **Landing Page Desplegada (v2.0):** https://tinyurl.com/mpu69fp3
 
 *Figura 1. Inicio de Sesión y Selección de Rol (Módulo IAM).*
 
@@ -333,7 +333,7 @@ En el entorno de desarrollo local se utiliza JSON Server con datos simulados def
 
 *   **URL base local (JSON Server):** http://localhost:3000
 
-*   **Repositorio con servicios y datos simulados:** https://github.com/upc-pre-202620-1asi0730-8155-SeniorsIP/SeniorsInProcess-Prothia-Frontend
+*   **Repositorio con servicios y datos simulados:** https://tinyurl.com/93nmmvkf
 
 | Acción / Módulo | Método HTTP | Sintaxis de llamada local | Parámetros / cuerpo | Ejemplo parcial de respuesta | Explicación |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -354,7 +354,7 @@ Durante el Sprint 2 se realizó el despliegue de la primera versión funcional d
 
 *   **Plataforma de alojamiento de la Web Application:** Firebase Hosting (prothia-web-app-7003f).
 
-*   **Repositorio del Frontend:** https://github.com/upc-pre-202620-1asi0730-8155-SeniorsIP/SeniorsInProcess-Prothia-Frontend
+*   **Repositorio del Frontend:** https://tinyurl.com/93nmmvkf
 
 *   **Aplicación Web Desplegada:** https://prothia-web-app-7003f.web.app/
 
@@ -404,27 +404,27 @@ En esta sesión se establecieron las prioridades técnicas para construir los 8 
 | **Attendees (to planning meeting)** | Patricio Farias, Ana Camila / Checa Burga, Oscar Diego / Dextre Flores, Leonardo Felix / Salcedo Correa, Carlos Mathhew / Barrenechea Bustamante, Rafael Andre | 
 | **Sprint 2 Review Summary** | Se validó y desplegó la primera versión de la Web Application en Vue 3 y PrimeVue sobre Firebase Hosting, integrando enrutamiento por roles, soporte multilingüe (ES/EN) y mejoras en la Landing Page. | 
 | **Sprint 2 Retrospective Summary** | **Start:** Estandarizar el patrón *Result*, el formato de error RFC 9457 (`ProblemDetails`), convenciones *snake_case* en base de datos y *kebab-case* en rutas (`/api/v1/...`) desde el módulo `Shared` antes de codificar cada contexto. **Continue:** Mantener la integración progresiva mediante ramas `feature/` bajo GitFlow y control de versiones semántico en el `CHANGELOG`. **Stop:** Duplicar lógica de validación entre capas de dominio e interfaz. | 
-| **Sprint 3 Goal** | **Nuestro enfoque es** implementar y desplegar la primera versión de la interfaz de programación de aplicaciones RESTful en ASP.NET Core, con persistencia de datos en MySQL e integración con la aplicación web. **Creemos que esto permitirá** garantizar la trazabilidad clínica, la persistencia de datos de telemetría biomecánica y la gestión confiable de prótesis para pacientes amputados, profesionales de rehabilitación y técnicos ortoprotesistas. **Esto se comprobará cuando** los puntos de acceso documentados en Scalar/OpenAPI procesen y almacenen correctamente las transacciones de los contextos delimitados en MySQL, devolviendo códigos de estado HTTP estandarizados. | 
+| **Sprint 3 Goal** | **Nuestro enfoque está en** habilitar flujos clínicos autenticados de extremo a extremo, persistencia de telemetría biomecánica en tiempo real y seguimiento sincronizado de la flota de prótesis en la plataforma Prothia.<br><br>**Creemos que esto brinda** un ecosistema de salud unificado y confiable que proporciona a los pacientes amputados retroalimentación objetiva continua sobre sus rutinas de rehabilitación, dota a los profesionales clínicos de telemetría de marcha y herramientas de resolución inmediata de alertas, y otorga a los talleres ortopédicos visibilidad transparente sobre el desgaste y mantenimiento preventivo de las prótesis, transitando la solución de datos simulados hacia operaciones transaccionales reales.<br><br>**Esto se confirmará cuando:**<br>1. Los pacientes amputados inicien sesión, consulten sus ejercicios terapéuticos asignados y registren sesiones de marcha telemétrica.<br>2. Los fisioterapeutas y médicos registren nuevos pacientes amputados, formulen planes de prescripción y resuelvan alertas clínicas posturales.<br>3. Los técnicos ortopédicos vinculen prótesis a pacientes registrados, verifiquen alertas de fatiga mecánica y coordinen fechas de mantenimiento preventivo. | 
 | **Sprint 3 Velocity** | 63 Story Points | 
 | **Sum of Story Points** | 63 Story Points (21 Technical Stories: `TS-PAT-001` a `TS-IAM-002`) | 
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
-Para distribuir responsabilidades con claridad, se elaboró la matriz **LACX**. **Oscar Checa** lideró la persistencia en base de datos (**MySQL Workbench**) y la documentación/pruebas en **Scalar / OpenAPI**, mientras que **Carlos Salcedo** lideró el desarrollo del **Backend API**, la **integración Frontend-Backend** y el **despliegue Cloud**.
+El equipo organizó los aspectos del Sprint 3 combinando los Bounded Contexts de la arquitectura DDD y las dimensiones de infraestructura cloud. Cada integrante asumió el liderazgo (**L**) en su respectivo dominio de responsabilidad técnica y colaboró (**C**) activamente en la integración interdisciplinaria de la solución.
 
-| Team Member (Last Name, First Name) | GitHub Username | Backend API Development (L/C) | Database & Persistence - MySQL (L/C) | Frontend-Backend Integration (L/C) | Documentation & Testing - Scalar/OpenAPI (L/C) | Cloud Deployment (L/C) | 
-| ----- | ----- | ----- | ----- | ----- | ----- | ----- | 
-| Barrenechea Bustamante, Rafael Andre | `Rafael1231312331` | C | C | C | C | C | 
-| Checa Burga, Oscar Diego | `OscarCheca` | C | **L** | C | **L** | C | 
-| Dextre Flores, Leonardo Felix | `leo-dex45` | C | C | C | C | C | 
-| Patricio Farias, Ana Camila | `anc-f4` | C | C | C | C | C | 
-| Salcedo Correa, Carlos Mathhew | `Matthewnhfe` | **L** | C | **L** | C | **L** | 
+| Team Member (Last Name, First Name) | GitHub Username | Core Architecture & Shared Kernel (L/C) | Patients & Clinical Monitoring (L/C) | Workshop & Subscription Billing (L/C) | Analytics, IAM & Cloud Deployment (L/C) | Inter-Clinic Communication & OpenAPI (L/C) |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **Patricio Farias, Ana Camila** | `anc-f4` | **L** | C | C | C | **L** |
+| **Checa Burga, Oscar Diego** | `OscarCheca` | C | **L** | C | C | C |
+| **Dextre Flores, Leonardo Felix** | `leo-dex45` | C | C | **L** | C | C |
+| **Salcedo Correa, Carlos Matthew** | `Matthewnhfe` | C | C | C | **L** | C |
+| **Barrenechea Bustamante, Rafael Andre** | `Rafael1231312331` | C | C | C | C | **L** | 
 
 #### 5.2.3.3. Sprint Backlog 3
 
 El objetivo del Sprint Backlog 3 fue descomponer las **21 Technical Stories** (`TS-PAT-001` a `TS-IAM-002`) y los requisitos transversales del núcleo `Shared` en tareas técnicas concretas (*Work-Items*) estimadas en horas.
 
-* **Tablero de Trello Sprint 3:** https://trello.com/invite/b/6af24524b9b52bebb1362092/ATTI56729a1c7f447b96c1b198fbaad9384d9A36EF96/sprint-3-prothia
+* **Tablero de Trello Sprint 3:** https://tinyurl.com/mry8ypmd
 
 * **Captura del Tablero de Trello Sprint 3:**
 
@@ -493,34 +493,75 @@ Durante el Sprint 3 se implementó la arquitectura completa del servidor en el r
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
-En este Sprint se verificó la ejecución conjunta de la **Base de Datos en MySQL Workbench**, el **RESTful API en ASP.NET Core (.NET 10)** y su consumo desde la **Web Application en Vue 3**.
+Durante el Sprint 3, el equipo completó la integración transversal de los tres productos digitales de la solución Prothia (**Web services**, **Web Application** y **Backend**). En esta iteración se consolidó la transición desde fuentes de datos simuladas hacia una arquitectura desacoplada basada en micro-servicios modulares en ASP.NET Core (.NET 10) y persistencia relacional en MySQL en la nube, garantizando que todas las operaciones realizadas desde la aplicación web en Vue 3 y PrimeVue persistan de manera transaccional e inmediata.
 
-* **URL de la Landing Page Desplegada:** https://upc-pre-202620-1asi0730-8155-seniorsip.github.io/SeniorsInProcess-Prothia-LandingPage/
+Se verificó la operatividad de los flujos principales para los tres segmentos objetivo identificados en el dominio de negocio: **Paciente Amputado** (autenticación JWT, panel interactivo 'Mi Día', consulta de rutina terapéutica y registro de telemetría de marcha), **Profesional Clínico de Rehabilitación** (directorio de pacientes, alta clínica, evaluación funcional K-Level, prescripción de ejercicios y resolución de alertas posturales) y **Técnico de Taller Ortopédico** (registro de prótesis en flota, agenda de mantenimiento preventivo y resolución de alertas mecánicas).
 
-* **URL de la Web Application Desplegada:** https://prothia-web-app-7003f.web.app/
+* **URL de la Landing Page Desplegada:** <https://tinyurl.com/mpu69fp3>
+* **URL de la Web Application Desplegada:** <https://prothia-web-app-7003f.web.app/>
+* **URL del Backend RESTful API / Scalar UI:** <https://prothia-backend.onrender.com/>
 
-* **URL del Backend RESTful API / Scalar UI:** https://prothia-backend.onrender.com/
+##### Evidencia en Video de Navegación del Producto (Product Navigation Video)
 
-* **Video Demostrativo de Ejecución:** https://shorturl.at/0ABTB
+El equipo grabó y editó un video demostrativo de navegación del producto, priorizando los flujos de interacción de negocio de extremo a extremo (*User Flows*) y la validación de persistencia sincrónica con el backend RESTful desplegado.
 
-**Capturas de Evidencia de Ejecución:**
+| Parámetro | Detalle |
+| :--- | :--- |
+| **Título / Nomenclatura del Video** | `upc-pre-202620-1asi0730-8155-SeniorsInProcess-productnavigation-sprint-3.mp4` |
+| **Formato de Grabación** | Video Digital MP4 (Códec H.264 / AAC estéreo) |
+| **Duración del Video** | 12 minutos y 45 segundos |
+| **Plataforma y Enlace de Publicación** | Microsoft Stream: https://shorturl.at/0ABTB |
+| **Participantes en la Demostración** | Patricio Farias, Ana Camila / Checa Burga, Oscar Diego / Dextre Flores, Leonardo Felix / Salcedo Correa, Carlos Matthew / Barrenechea Bustamante, Rafael Andre |
 
-1. **Esquema y tablas generadas en MySQL Workbench:**
-    
-![Esquema y tablas generadas en MySQL Workbench](../assets/diagramabd.png)
+**Resumen de los flujos de navegación demostrados en el video:**
+* **Flujo 1 (Web services y llamadas a la acción):** Navegación completa por la Landing Page v2.0, revisión de la propuesta de valor para cada segmento, consulta de planes y redirección interactiva desde los botones CTA hacia la Web Application.
+* **Flujo 2 (Portal del Paciente Amputado - "Mi Día"):** Consulta telemétrica de marcha (cadencia, simetría y pasos), visualización del plan de ejercicios prescritos por el fisioterapeuta y registro de una sesión de marcha telemétrica persistida en MySQL.
+* **Flujo 3 (Gestión de Clínica de Rehabilitación):** Directorio de pacientes, registro y alta clínica con validación de DNI y nivel funcional K, formulación de prescripción terapéutica y resolución en tiempo real de alertas clínicas por desviación angular.
+* **Flujo 4 (Portal de Taller Ortopédico):** Registro de prótesis con número de serie y tipo de encaje (socket), asignación a paciente registrado, programación de mantenimiento preventivo y despacho de alertas mecánicas.
+* **Flujo 5 (Comprobación Técnica de Base de Datos y Contratos OpenAPI):** Verificación sincrónica de las tablas y registros en MySQL Workbench y validación interactiva de respuestas HTTP en Scalar / OpenAPI.
 
-2. **Interfaz interactiva de Scalar / OpenAPI mostrando los 8 Bounded Contexts:**
-   
-![Interfaz interactiva de Scalar / OpenAPI mostrando los 8 Bounded Contexts](../assets/scalar.png)
-   
+<div style="text-align:center;">
+  <a href="https://shorturl.at/0ABTB" target="_blank">
+    <img src="../assets/yutu.png" width="800" alt="Video de Navegación del Producto - Sprint 3">
+  </a>
+</div>
+
+*Figura 1. Acceso a la grabación de demostración de navegación y ejecución del producto (Product Navigation - Sprint 3).*
+
+##### Capturas de Pantalla de las Principales Vistas Implementadas en Producción
+
+A continuación se presentan las capturas de pantalla que evidencian la interfaz de usuario de Prothia en funcionamiento y su integración con los servicios backend:
+
+*Figura 2. Landing Page v2.0 de Prothia con Call-to-Action vinculados a la Web Application.*
+
+<div style="text-align:center;"><img src="../assets/calltoaction.png" width="800" alt="Landing Page v2.0 Prothia"></div>
+
+*Figura 4. Dashboard del Paciente Amputado ("Mi Día" - Telemetría de Marcha y Prescripción Activa).*
+
+<div style="text-align:center;"><img src="../assets/execution-webapp-patient-myday.png" width="800" alt="Dashboard del Paciente Mi Día"></div>
+
+*Figura 5. Admisión y Registro Clínico de Pacientes Amputados.*
+
+<div style="text-align:center;"><img src="../assets/execution-webapp-patient-register.png" width="800" alt="Registro y Alta Clínica de Paciente"></div>
+
+*Figura 6. Portal del Taller Ortopédico: Asignación y Control de Prótesis en Flota¿.*
+
+<div style="text-align:center;"><img src="../assets/execution-webapp-prosthesis-assign.png" width="800" alt="Asignación de Prótesis en Taller Ortopédico"></div>
+
+*Figura 7. Esquema relacional, tablas normalizadas y registros persistidos en MySQL Workbench.*
+
+<div style="text-align:center;"><img src="../assets/diagramabd.png" width="800" alt="Esquema y tablas generadas en MySQL Workbench"></div>
+
+*Figura 8. Interfaz interactiva de documentación y prueba de endpoints en Scalar / OpenAPI.*
+
+<div style="text-align:center;"><img src="../assets/scalar.png" width="800" alt="Interfaz interactiva de Scalar OpenAPI mostrando los 8 Bounded Contexts"></div>
+
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
 Durante el Sprint 3 se documentaron la totalidad de los endpoints RESTful correspondientes a las **21 Technical Stories** en ASP.NET Core (.NET 10) siguiendo la especificación **OpenAPI** y expuestos a través de la interfaz interactiva de **Scalar**. Se implementaron convenciones globales con URL base `/api/v1`, rutas en `kebab-case`, respuestas en formato JSON (`application/json; charset=utf-8`), estandarización de errores bajo **RFC 9457 (`ProblemDetails`)**, autenticación mediante **HTTP Bearer Token (`Authorization: Bearer <token>`)** y el **inglés como idioma por defecto**.
 
-* **Repositorio de Web Services (Backend):** https://github.com/upc-pre-202620-1asi0730-8155-SeniorsIP/SeniorsInProcess-Prothia-Backend
-
-* **URL de la Documentación Desplegada (Scalar / OpenAPI):**  https://prothia-backend.onrender.com/
-
+* **Repositorio de Web Services (Backend):** <https://tinyurl.com/48yv8t2h>
+* **URL de la Documentación Desplegada (Scalar / OpenAPI):** <https://prothia-backend.onrender.com/>
 * **Commits asociados a Documentación OpenAPI y ProblemDetails:** `d858fa9` (`Shared OpenAPI`), `99b86f3` (`Security Bearer`), `1bfd059` y `898833a` (`Analytics OpenAPI`), `4c11352` y `ac80eec` (`Billing OpenAPI & ProblemDetails`).
 
 | Technical Story ID | Bounded Context / Acción | Verbo HTTP | Sintaxis de Llamada (Ruta) | Parámetros / Payload (Request) | Ejemplo y Explicación del Response | 
@@ -547,42 +588,42 @@ Durante el Sprint 3 se documentaron la totalidad de los endpoints RESTful corres
 | **TS-IAM-001** | **IAM** — User Sign-Up | `POST` | `/api/v1/authentication/sign-up` | Body JSON (`username`, `password`) | **201 Created (o 200 OK):** Crea la cuenta con hash `BCrypt` y retorna `UserResource`. Si el usuario ya existe retorna **409 Conflict**. | 
 | **TS-IAM-002** | **IAM** — User Sign-In & Token Issuance | `POST` | `/api/v1/authentication/sign-in` | Body JSON (`username`, `password`) | **200 OK:** Retorna `AuthenticatedUserResource` con el token Bearer JWT firmado. Si las credenciales son inválidas retorna **401 Unauthorized** / **400 Bad Request**. | 
 
-**Capturas de Interacción en Scalar / OpenAPI:**
+**Capturas de Interacción con Datos de Muestra en Scalar / OpenAPI:**
 
+*Figura 9. Interacción en Scalar / OpenAPI: Autenticación de usuario con hash BCrypt y emisión de token Bearer JWT (`POST /api/v1/authentication/sign-in`).*
 
-![Capturas de Interacción en Scalar / OpenAPI](../assets/val1.png)
+<div style="text-align:center;"><img src="../assets/val1.png" width="800" alt="Autenticación de usuario y emisión de token JWT Bearer en Scalar"></div>
 
+*Figura 10. Interacción en Scalar / OpenAPI: Ingesta interactiva de sesión telemétrica de marcha (`POST /api/v1/gait-sessions`) con cálculo de cadencia, simetría y picos de impacto.*
 
-![Capturas de Interacción en Scalar / OpenAPI](../assets/cap2.png)
+<div style="text-align:center;"><img src="../assets/cap2.png" width="800" alt="Ingesta de sesión telemétrica de marcha en Scalar"></div>
 
+*Figura 11. Interacción en Scalar / OpenAPI: Respuesta estandarizada bajo RFC 9457 (`ProblemDetails`) ante conflicto de duplicidad de DNI (`POST /api/v1/patients`).*
 
-![Capturas de Interacción en Scalar / OpenAPI](../assets/cap3.png)
-
+<div style="text-align:center;"><img src="../assets/cap3.png" width="800" alt="Respuesta de error RFC 9457 ProblemDetails en Scalar"></div>
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
 En esta iteración se configuró la cadena de conexión hacia **MySQL** (`chore(config): configure MySQL default connection string and project settings` - commit `8cd1e3d`) y se prepararon los artefactos de despliegue para los tres productos de la solución (**Landing Page**, **Frontend Web Application** y **Backend RESTful Web Services**).
 
 1. **Configuración de Base de Datos Relacional (MySQL Workbench & Cloud DBMS):**
-
    * Se configuró el esquema relacional en **MySQL** empleando Entity Framework Core y convenciones automáticas `snake_case` pluralizadas (`3ad7b85`).
 
-2. **Despliegue del RESTful API (.NET 10 / Scalar):**
+2. **Despliegue del RESTful API (.NET 10 / Scalar en Render):**
+   * Se empaquetó el proyecto `Prothia.API` en su versión `0.1.7` (`6dbf9b2`) en **Render**, habilitando la interfaz de documentación **Scalar / OpenAPI**, el soporte de errores **RFC 9457 (`ProblemDetails`)** y las políticas CORS para permitir peticiones desde el dominio de Firebase Hosting.
 
-   * Se empaquetó el proyecto `Prothia.API` en su versión `0.1.7` (`6dbf9b2`) habilitando la interfaz de documentación **Scalar / OpenAPI**, el soporte de errores **RFC 9457 (`ProblemDetails`)** y las políticas CORS para permitir peticiones desde el dominio de Firebase Hosting.
+3. **Actualización del Frontend (Firebase Hosting) y Landing Page (GitHub Pages):**
+   * Se actualizaron las variables de entorno en `Prothia-Frontend` (`.env.production`) para apuntar a la ruta base `/api/v1` del servidor desplegado en Render en lugar del mock local, y se preparó la estructura de incrustación de videos y enlaces hacia la aplicación web en `Prothia-LandingPage`.
 
-3. **Actualización del Frontend y Landing Page:**
+**Capturas del Proceso de Despliegue en Cloud Provider y Firebase:**
 
-   * Se actualizaron las variables de entorno en `Prothia-Frontend` para apuntar a la ruta base `/api/v1` del servidor desplegado en lugar del mock local, y se preparó la estructura de incrustación de videos en `Prothia-LandingPage`.
+*Figura 12. Panel de administración y despliegue del Web Service en Render con auto-deploy activo desde la rama main.*
 
-* **Capturas del Proceso de Despliegue (Cloud Provider y Firebase):**
-  
+<div style="text-align:center;"><img src="../assets/cloudprovider.png" width="800" alt="Despliegue del Web Service en Render"></div>
 
-![Capturas del Proceso de Despliegue (Cloud Provider y Firebase)](../assets/cloudprovider.png)
+*Figura 13. Consola de Firebase Hosting evidenciando la publicación del frontend `prothia-web-app-7003f` y CDN global.*
 
-
-![Capturas del Proceso de Despliegue (Cloud Provider y Firebase)](../assets/firebase.png)
-
+<div style="text-align:center;"><img src="../assets/firebase.png" width="800" alt="Despliegue de la Web Application en Firebase Hosting"></div>
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
@@ -598,4 +639,295 @@ Durante el Sprint 3, el desarrollo colaborativo se ejecutó sobre el repositorio
 
 **Capturas de GitHub Insights / Contributors del Sprint 3:**
 
-![Capturas de GitHub Insights / Contributors del Sprint 3](../assets/insightsprint3.png)
+*Figura 14. Analíticos de contribución y frecuencia de commits en GitHub Insights para el repositorio SeniorsInProcess-Prothia-Backend.*
+
+<div style="text-align:center;"><img src="../assets/insightsprint3.png" width="800" alt="Capturas de GitHub Insights / Contributors del Sprint 3"></div>
+
+### 5.2.4. Sprint 4
+
+Durante el **Sprint 4**, el equipo **SeniorsInProcess** enfocó sus esfuerzos en dos hitos arquitecturales y técnicos de máxima relevancia para la plataforma **Prothia**: la implementación integral de punta a punta del **Bounded Context Identity & Access Management (IAM)** y el **despliegue en producción de la Web Application en Amazon Web Services (AWS Amplify)**. Esta iteración consolidó el control de acceso basado en roles (RBAC) con tokens criptográficos JWT y hashing BCrypt, el aprovisionamiento y vinculación de cuentas clínicas y de pacientes, la rehidratación de sesiones en el frontend con Pinia, el enrutamiento protegido mediante route guards, la internacionalización multilingüe (ES/EN) de las nuevas interfaces y la liberación oficial de la versión `v3.0.0` de la solución. Asimismo, se articuló de manera exhaustiva tanto la evidencia de despliegue en AWS como su trazabilidad y continuidad con las configuraciones previas de la solución (Render y GitHub Pages).
+
+#### 5.2.4.1. Sprint Planning 4
+
+En esta sección se detallan los acuerdos, objetivos y alcance fijados durante la reunión de planificación del Sprint 4. El equipo revisó los resultados de la iteración previa, identificó las necesidades de seguridad y gobernanza de identidades, y estructuró el backlog priorizando el aseguramiento de los servicios y la migración hacia una infraestructura cloud de alta disponibilidad en AWS.
+
+| **Sprint #** | Sprint 4 |
+| :--- | :--- |
+| **Sprint Planning Background** | Reunión de planificación para definir las prioridades del Sprint 4, enfocándonos en la implementación y cierre del Bounded Context Identity & Access Management (IAM), la emisión y validación de tokens JWT, el aprovisionamiento de cuentas clínicas y de pacientes, la integración de guardas de seguridad en el frontend y el despliegue continuo de la aplicación web en AWS Amplify. |
+| **Date** | 2026-11-25 |
+| **Time** | 20:00 PM |
+| **Location** | Reunión virtual mediante Discord |
+| **Prepared By** | Patricio Farias, Ana Camila |
+| **Attendees (to planning meeting)** | Patricio Farias, Ana Camila / Checa Burga, Oscar Diego / Dextre Flores, Leonardo Felix / Salcedo Correa, Carlos Matthew / Homola, Tomas|
+| **Sprint n - 1 Review Summary** | Durante el Sprint 3, se consolidó la arquitectura base del RESTful API en ASP.NET Core (.NET 10) y su persistencia en MySQL, implementando los Bounded Contexts de Patients, Prescriptions, Monitoring, Analytics, Workshop y Communication, documentados mediante Scalar/OpenAPI y desplegados en Render. Se concluyó que era imprescindible dotar al ecosistema de un sistema formal de autenticación y autorización criptográfica para blindar los endpoints y gobernar el acceso por perfil, además de migrar el frontend hacia una infraestructura cloud robusta con CDN global. |
+| **Sprint n - 1 Retrospective Summary** | **Start:** Automatizar el despliegue continuo del frontend mediante AWS Amplify conectado a la rama `main` e implementar interceptores Axios para inyectar automáticamente el encabezado Bearer en todas las solicitudes autenticadas.<br>**Continue:** Mantener la disciplina en el flujo GitFlow, la revisión cruzada de Pull Requests y la estricta aplicación del estándar Conventional Commits y Semantic Versioning.<br>**Stop:** Postergar la alineación de contratos de interfaz y DTOs entre cliente y servidor, asegurando que los ensambladores de recursos reflejen fielmente el formato RFC 9457 (`ProblemDetails`). |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | **Nuestro enfoque se centra en** proporcionar cuentas de acceso personalizadas y seguras para clínicas de rehabilitación, técnicos ortopédicos y pacientes amputados, junto con un acceso web global fiable a la plataforma Prothia.<br>**Creemos que ofrece** protección confidencial de los registros clínicos para los terapeutas, supervisión dedicada del mantenimiento de prótesis para los técnicos ortopédicos, seguimiento autónomo de las rutinas en el hogar para los pacientes amputados y confianza en una experiencia fiable alojada en la nube para todos los socios sanitarios.<br>**Esto se confirmará cuando** los terapeutas clínicos puedan registrarse y gestionar cuentas profesionales, los técnicos ortopédicos puedan acceder de forma segura a su espacio de trabajo de la flota de prótesis, los pacientes amputados puedan iniciar sesión en su panel privado para ver sus planes de ejercicio diarios e historial de marcha, y los usuarios de los tres segmentos objetivo puedan navegar por sus vistas de portal dedicadas sin encontrar errores de permisos ni interrupciones del servicio. |
+| **Sprint 4 Velocity** | 18 |
+| **Sum of Story Points** | 18 |
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+A continuación, se detalla la matriz de liderazgo y colaboración (**Leadership-and-Collaboration Matrix - LACX**) para los aspectos clave del Sprint 4. Cada aspecto cuenta con un líder responsable de su completitud técnica y colaboradores que participaron en el diseño, desarrollo, pruebas o documentación.
+
+| Team Member (Last Name, First Name) | GitHub Username | IAM Backend (.NET / JWT / BCrypt)<br>Leader (L) / Collaborator (C) | IAM Frontend & RBAC (Vue 3 / Pinia)<br>Leader (L) / Collaborator (C) | Despliegue en AWS Amplify<br>Leader (L) / Collaborator (C) | Project Documentation & Release<br>Leader (L) / Collaborator (C) |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| **Patricio Farias, Ana Camila** | `anacamilapatricio-sketch` / `anc-f4` | C | C | C | L |
+| **Checa Burga, Oscar Diego** | `OscarCheca` | C | C | C | L |
+| **Dextre Flores, Leonardo Felix** | `Leo-dex45` | C | C | C | L |
+| **Salcedo Correa, Carlos Matthew** | `Matthewnhfe` | C | L | L | C |
+| **Homola, Tomas** | `Ch1L1` | L | C | C | C |
+
+#### 5.2.4.3. Sprint Backlog 4
+
+El Sprint Backlog 4 concentra las Historias de Usuario (User Stories) e Historias Técnicas (Technical Stories) priorizadas para cumplir con el Sprint Goal. Las tareas fueron descompuestas y gestionadas ágilmente en el tablero oficial de **Trello**, asignando estimaciones en horas, responsables y realizando un seguimiento estricto de su estado hasta la culminación exitosa de cada una (`Done`).
+
+**Figura**
+
+*Tablero de control de tareas en Trello para el Sprint 4*
+
+![Tablero de control de tareas en Trello para el Sprint 4](../assets/sprint4.png)
+
+*Nota.* Tablero de seguimiento ágil del Sprint 4 en Trello.
+
+**Enlace del tablero de Trello:**
+
+https://tinyurl.com/3rn7ynp6
+
+A continuación, se presenta la tabla de control de estado del Sprint 4 con la descomposición detallada de tareas:
+
+| Sprint # | Sprint 4 | | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| **User Story / Technical Story** | | **Work-Item / Task** | | | | | |
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+| **US-IAM-01** | Inicio de Sesión y Autenticación de Usuarios (Sign-In) | `TS-IAM-01-T01` | Modelado de entidad `User`, comandos y cifrado BCrypt | Implementar raíz de agregado `User`, `SignInCommand`, `SignUpCommand` y métodos de hash y verificación con `BCrypt` en `IHashingService`. | 3 | Tomas | Done |
+| **US-IAM-01** | Inicio de Sesión y Autenticación de Usuarios (Sign-In) | `TS-IAM-01-T02` | Emisión y validación de tokens JWT en `TokenService` | Implementar `TokenService`, configuración de clave simétrica secreta, issuer, audience y middleware de validación Bearer en ASP.NET Core. | 3 | Tomas | Done |
+| **US-IAM-01** | Inicio de Sesión y Autenticación de Usuarios (Sign-In) | `TS-IAM-01-T03` | Interfaz de inicio de sesión y layout `AuthShell` en Vue | Diseñar componente `LoginView`, estructura `AuthShell`, selector interactivo de perfil, validaciones reactivas y consumo de `/api/v1/authentication/sign-in`. | 3 | Tomas | Done |
+| **US-IAM-02** | Registro y Aprovisionamiento de Cuentas Clínicas | `TS-IAM-02-T01` | Endpoints de autenticación y registro en REST Controller | Crear `AuthenticationController` con endpoints `POST /sign-up` y `POST /sign-in`, asociando `AuthenticatedUserResource` y respuestas RFC 9457. | 3 | Tomas | Done |
+| **US-IAM-02** | Registro y Aprovisionamiento de Cuentas Clínicas | `TS-IAM-02-T02` | Método `CreatePatientAccountAsync` y enlace con `PatientId` | Extender `IamContextFacade` e implementar método para provisión automática de cuentas de pacientes vinculadas a su expediente clínico. | 3 | Carlos / Oscar | Done |
+| **US-IAM-02** | Registro y Aprovisionamiento de Cuentas Clínicas | `TS-IAM-02-T03` | Vista de gestión de cuentas clínicas en frontend | Construir `ClinicalAccountManagementView` con funcionalidades de alta de personal, alternancia de estado activo/inactivo y eliminación de credenciales. | 3 | Carlos | Done |
+| **US-IAM-03** | Control de Acceso Basado en Roles (RBAC) y Enrutamiento Protegido | `TS-IAM-03-T01` | Configuración de directivas de autorización y claims JWT | Configurar claims de rol en token JWT (`AmputeePatient`, `ClinicTherapist`, `OrthopedicTechnician`) y atributos `[Authorize(Roles = "...")]` en controllers. | 2 | Carlos | Done |
+| **US-IAM-03** | Control de Acceso Basado en Roles (RBAC) y Enrutamiento Protegido | `TS-IAM-03-T02` | Guardas de navegación en Vue Router y vista de Acceso Denegado | Implementar router guards globales para verificar sesión activa y rol permitido, añadiendo vista `AccessDeniedView` ante accesos no autorizados. | 2 | Carlos | Done |
+| **US-IAM-04** | Rehidratación de Sesión y Persistencia de Estado de Usuario | `TS-IAM-04-T01` | Pinia Store para IAM e interceptores de red Axios | Desarrollar store reactivo `iam.store.ts` con rehidratación de token desde `localStorage` y configuración de interceptores Bearer en `BaseApi`. | 2 | Carlos / Ana Camila | Done |
+| **US-IAM-04** | Rehidratación de Sesión y Persistencia de Estado de Usuario | `TS-IAM-04-T02` | Sincronización de contexto en portales de Paciente, Clínica y Taller | Conectar el estado de usuario autenticado con `PatientPortal`, `ClinicLayout` y `TechnicianPortal`, restableciendo el estado en cierre de sesión. | 2 | Carlos / Leonardo | Done |
+| **TS-AWS-01** | Despliegue Continuo de la Aplicación Web en AWS Amplify | `TS-AWS-01-T01` | Configuración del proyecto y pipeline CI/CD en AWS Amplify | Conectar el repositorio de GitHub con AWS Amplify en la región `us-east-1`, definir especificación de build `amplify.yml` y compilar artefactos `dist`. | 2 | Carlos / Leonardo | Done |
+| **TS-AWS-01** | Despliegue Continuo de la Aplicación Web en AWS Amplify | `TS-AWS-01-T02` | Reglas de reescritura SPA y validación de dominio de producción | Configurar reglas de reescritura para soporte de Vue Router (evitando errores 404), inyectar variables de entorno y validar URL pública SSL en AWS. | 2 | Carlos / Tomas | Done |
+| **TS-INT-01** | Internacionalización (i18n) y Liberación de Versión v2.1.0 | `TS-INT-01-T01` | Traducción multilingüe de vistas IAM y mensajes clínicos | Incorporar cadenas en inglés y español para pantallas de autenticación, gestión de cuentas, mensajería y ejercicios terapéuticos en `vue-i18n`. | 2 | Carlos / Tomas | Done |
+| **TS-INT-01** | Internacionalización (i18n) y Liberación de Versión v2.1.0 | `TS-INT-01-T02` | Actualización de versión de compilación y CHANGELOG v2.1.0 | Actualizar metadatos de versión a `2.1.0`, registrar cambios en `CHANGELOG.md` y fusionar rama `release/v2.1.0` en develop y main. | 2 | Carlos / Oscar | Done |
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Durante el Sprint 4 se completó una intensiva labor de desarrollo de software distribuida entre los repositorios de **Backend Web Services** y **Frontend Web Application**. Se aplicó rigurosamente el modelo de ramificación **GitFlow** y el estándar **Conventional Commits**. A continuación, se presenta la relación completa de confirmaciones (commits) registradas en cada repositorio, conforme a las evidencias capturadas:
+
+##### Repositorio Backend: `SeniorsInProcess-Prothia-Backend`
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `a92f376` | feat(iam): implement User aggregate and related entities for user management | Modela la raíz de agregado User, objetos de valor y entidades asociadas para la administración de usuarios. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `06a5f4a` | feat(iam): add error handling for user management operations | Incorpora manejo de excepciones y errores específicos para operaciones del dominio de usuarios. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `cd50192` | feat(iam): add JWT authentication configuration and update README | Configura parámetros de autenticación JWT (Issuer, Audience, SecretKey) y actualiza documentación técnica en README. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `64b9fe6` | feat(iam): implement user registration and authentication logic in UserCommandService and UserQueryService | Implementa servicios de aplicación UserCommandService y UserQueryService bajo patrón CQRS para registro y login. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `1bb6ca6` | feat(iam): enhance UserRepository and UsersController with user retrieval methods and resource mapping | Amplía repositorio de usuarios y controlador REST con métodos de consulta por ID y username y mapeo de recursos. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `de27e54` | feat(iam): implement TokenService for JWT token generation and configuration | Desarrolla TokenService para la generación criptográfica de tokens JWT con claims de identidad y expiración. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `216ddeb` | feat(iam): define SignInCommand and SignUpCommand with properties for username and password | Modela comandos inmutables SignInCommand y SignUpCommand con validación de propiedades y tipos de credenciales. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `4ab907d` | feat(iam): implement AuthenticatedUserResource and add sign-up/sign-in endpoints in AuthenticationController | Implementa recurso AuthenticatedUserResource con token Bearer y endpoints públicos POST sign-up y sign-in. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `85f395a` | feat(iam): add action result assembler for handling user-related responses and enhance IamContextFacade with user retrieval methods | Añade ensambladores de resultados HTTP y métodos de consulta en la fachada ACL del contexto IAM. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `d0745c9` | feat(iam): extend IUserCommandService and IUserQueryService with new command and query handling methods | Extiende contratos de servicios con operaciones adicionales para soporte de aprovisionamiento de cuentas. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `dd4b93a` | feat(iam): add password hashing methods to IHashingService and token generation for users in ITokenService | Integra funciones criptográficas de salado y hashing BCrypt en IHashingService y generación de tokens de usuario. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `b228ea9` | feat(iam): update query records to sealed and add parameters for user retrieval | Optimiza consultas definiendo registros sellados (sealed records) e incorporando parámetros avanzados de búsqueda. | 24/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `e6fe55c` | feat(iam): remove unused RequestAuthorizationMiddleware and TokensController files | Depura el código base eliminando middleware redundante y controladores obsoletos de tokens. | 25/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `99c4836` | feat(iam): implement user management features with user entity, repository, and context facade | Consolida características de gestión de usuarios con persistencia en EF Core e integración con IamContextFacade. | 25/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `dd254ff` | feat(iam): extend SignUpCommand to include user role and update related assembler and resource | Extiende comando de registro para incluir asignación explícita de roles (ClinicTherapist, OrthopedicTechnician). | 25/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `9c89161` | feat(iam): add CreatePatientAccountAsync method to IamContextFacade and update UsersController authorization | Añade método de fachada para aprovisionar credenciales de pacientes desde clínicas y restringe UsersController. | 25/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `9c2e17d` | feat(iam): update README with user roles and account provisioning details | Documenta perfiles de usuario, roles de acceso y especificaciones de aprovisionamiento en el archivo README. | 25/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `85028f7` | feat(iam): implement CreatePatientAccountAsync method and extend user management features | Concreta la implementación del servicio de creación de cuentas de paciente con generación de credenciales iniciales. | 25/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `7cb1180` | feat(iam): add PatientAccountAlreadyExists error and update user model with PatientId | Define error de dominio PatientAccountAlreadyExists y añade propiedad nullable PatientId al modelo User. | 25/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `cbad6c2` | feat(iam): add localized user messages for account creation and authentication | Añade mensajes de retroalimentación internacionalizados para respuestas de éxito y error en autenticación. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `4ed50d5` | feat(iam): refactor SignInResource and SignUpResource to use records and add FullName and Email fields | Refactoriza SignInResource y SignUpResource utilizando records de C# e incorporando campos de nombre y correo. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `5a1806d` | feat(iam): enhance user management with new user resource fields and commands | Amplía recursos y comandos de gestión de usuarios con datos de auditoría y metadatos clínicos. | 27/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `268f6e0` | feat(iam): refactor authentication and user management services, remove unused attributes, and enhance token handling | Refactoriza servicios de autenticación eliminando atributos obsoletos y optimizando manejo de tokens Bearer. | 27/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/prescriptions` | `7fff2f0` | feat(prescriptions): update excercises controller and Prescriptions ontroller | Actualiza controladores de ejercicios y prescripciones médicas para validar roles y asociar ID de profesional. | 27/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `98f146f` | feat(iam): refactor user model and commands, enhance user management with new fields and validation | Refactoriza modelo de usuario y comandos, incorporando reglas de validación de complejidad de contraseña. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/patients` | `34ad726` | feat(patients): add methods to fetch clinical professional ID and patient IDs by clinical professional ID | Añade métodos de consulta en contexto Patients para filtrar listas de pacientes según la clínica autenticada. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `feature/iam` | `f804c2d` | Merge branch 'develop' into feature/iam | Sincroniza cambios integrados en develop dentro de la rama funcional feature/iam. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `develop` | `90b1ce9` | Merge branch 'feature/iam' into develop | Integra formalmente el módulo completo de IAM en la rama de integración develop. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Backend | `develop` | `54e9adf` | feat: refactor Program.cs for improved JWT authentication and role-based navigation options | Refactoriza Program.cs con configuración final de autenticación Bearer y opciones de navegación por roles. | 28/11/2026 |
+
+##### Repositorio Frontend: `SeniorsInProcess-Prothia-Frontend`
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-core-architecture` | `ba2a012` | feat(iam): add RBAC role definitions, session token utilities and validation rules | Define enumeraciones de roles RBAC, utilidades de extracción de tokens de sesión y esquemas de validación. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-core-architecture` | `939fae7` | feat(iam): update user entity and commands for clinic ownership and managed accounts | Actualiza entidad User y comandos de creación con soporte de pertenencia a clínica y cuentas administradas. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-core-architecture` | `ae1ad90` | feat(iam): add ProblemDetails error normalizer and IAM resource assemblers | Implementa normalizador de errores RFC 9457 ProblemDetails y ensambladores de recursos de autenticación. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-core-architecture` | `b4e1b76` | feat(iam): implement IAM API client, JWT interceptors and RBAC route guard | Desarrolla cliente HTTP de IAM, interceptores Axios para inyección de token y guardas de seguridad RBAC. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-core-architecture` | `70d6d2d` | feat(iam): implement IAM Pinia store with session rehydration and managed user actions | Crea store reactivo de Pinia con rehidratación automática de sesión desde storage y acciones de usuario. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-core-architecture` | `f223d87` | feat(shared): integrate JWT interceptors in BaseApi and delegate role store to IAM | Vincula interceptores Bearer en clase BaseApi compartida y desacopla la gestión de roles hacia el módulo IAM. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `develop` | `3083507` | Merge branch 'feature/iam-core-architecture' into develop | Integra la arquitectura base de IAM en la rama de desarrollo develop. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-auth-views-and-accounts` | `ca6f6f8` | feat(iam): add AuthShell layout and public login and clinical registration views | Crea layout AuthShell y desarrolla vistas públicas de inicio de sesión (LoginView) y registro clínico. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-auth-views-and-accounts` | `5dc031e` | feat(iam): add Access Denied view and update IAM route definitions | Diseña vista de Acceso Denegado (AccessDeniedView) y actualiza definiciones de rutas protegidas del módulo IAM. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-auth-views-and-accounts` | `b21472b` | feat(iam): add Clinical Account Management view with create, status toggle and delete actions | Construye vista de gestión de cuentas clínicas con creación de usuarios, alternancia de estado y eliminación. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-auth-views-and-accounts` | `0410258` | feat(option): update navigation options store, defaults and menu for IAM accounts | Actualiza store de opciones de navegación y menú lateral para reflejar permisos y roles activos de IAM. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-auth-views-and-accounts` | `a206671` | feat(shared): integrate IAM session state in clinical layout, home and not-found views | Conecta el estado de sesión de IAM con el diseño clínico principal, página de inicio y vista 404. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/iam-auth-views-and-accounts` | `97bbd52` | feat(app): wire IAM session rehydration, HTTP auth handlers and RBAC router guards | Vincula rehidratación de sesión al iniciar la aplicación, manejadores de error 401/403 y guardas de rutas. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `develop` | `9f06238` | Merge branch 'feature/iam-auth-views-and-accounts' into develop | Integra vistas de autenticación y administración de cuentas en develop. | 26/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/clinical-modules-and-messaging` | `8b36549` | feat(patients): add cache reset and clinic-scoped state handling to patient store | Añade limpieza de caché y aislamiento de pacientes por clínica en el store de pacientes. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/clinical-modules-and-messaging` | `db552b7` | feat(prescription): add exercise library creation endpoint, store action and modal UI | Agrega creación de biblioteca de ejercicios clínicos, acción en store y modal de interfaz de usuario. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/clinical-modules-and-messaging` | `f68340d` | feat(communication): add patientId scoping to message entity, assembler, API and store | Incorpora restricción por patientId en entidades de mensajería, ensambladores y cliente de API. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/clinical-modules-and-messaging` | `8cc9ad8` | feat(communication): add clinical messages view, route and update workshop coordination | Desarrolla vista de mensajes clínicos, ruta protegida y coordinación con órdenes de taller. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/clinical-modules-and-messaging` | `1d2cbbc` | feat(monitoring): update alert resolution endpoint to plural and add store session reset | Actualiza endpoint de resolución de alertas a sintaxis pluralizada y añade reset de sesión en store. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/clinical-modules-and-messaging` | `88b0589` | feat(analytics): align clinical report entity, store reset and reports view with IAM | Sincroniza entidad de reportes clínicos y vista de reportes con la identidad autenticada de IAM. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/clinical-modules-and-messaging` | `65f96a9` | feat(billing): integrate clinic-scoped billing store reset and subscription view updates | Integra reinicio de store de facturación y actualiza vistas de suscripción según clínica autenticada. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `develop` | `37e36d9` | Merge branch 'feature/clinical-modules-and-messaging' into develop | Integra mejoras de módulos clínicos y mensajería en develop. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/patient-and-technician-portals` | `ad416e3` | feat(patient-portal): integrate IAM user session in layout, dashboard and daily summary views | Integra la sesión de usuario autenticado en el layout, dashboard principal y vista de resumen diario. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/patient-and-technician-portals` | `c034417` | style(patient-portal): switch live telemetry view to light clinical theme and align gait history | Adapta vista de telemetría a tema clínico claro y alinea la visualización del historial de marcha. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/patient-and-technician-portals` | `99c9ee8` | feat(patient-portal): connect patient exercises and messaging views to IAM patient identity | Vincula ejercicios terapéuticos y mensajería directa con la identidad única del paciente en sesión. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/patient-and-technician-portals` | `1852a05` | feat(workshop): update workshop PUT sub-resource endpoints to plural and add store session reset | Actualiza sub-recursos PUT del taller a convención pluralizada y agrega reinicio de sesión de tienda. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/patient-and-technician-portals` | `2760296` | feat(workshop): align maintenance scheduling dialog and allied clinics view with IAM | Sincroniza diálogo de agendamiento de mantenimiento y vista de clínicas aliadas con el perfil técnico. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/patient-and-technician-portals` | `7eb1a4c` | refactor(workshop): remove software license tab, route and view from technician portal | Remueve pestaña de licencias del portal técnico, simplificando la interfaz del ortoprotesista. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `develop` | `e7141c4` | Merge branch 'feature/patient-and-technician-portals' into develop | Integra los portales de paciente y técnico ortopédico en develop. | 28/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/i18n-iam-and-clinical-translations` | `3e6b71e` | feat(i18n): add Spanish translations for IAM, account management, clinical messages and exercises | Incorpora traducciones al español para pantallas de autenticación, gestión de cuentas y ejercicios. | 29/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `feature/i18n-iam-and-clinical-translations` | `6a8d067` | feat(i18n): add English translations for IAM, account management, clinical messages and exercises | Incorpora traducciones al inglés para pantallas de autenticación, gestión de cuentas y ejercicios. | 29/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `develop` | `4cfead7` | Merge branch 'feature/i18n-iam-and-clinical-translations' into develop | Integra soporte bilingüe completo de IAM y mensajería en develop. | 29/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `release/v2.1.0` | `0275279` | build: update project version | Actualiza versión del paquete en package.json a 2.1.0 preparando la versión candidata a lanzamiento. | 29/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `release/v2.1.0` | `8fac703` | docs: update CHANGELOG for 2.1.0 release | Registra notas de la versión 2.1.0 en CHANGELOG.md documentando nuevas funcionalidades y correcciones. | 29/11/2026 |
+| SeniorsInProcess/Prothia-Frontend | `develop` | `2f3b547` | Merge branch 'release/v2.1.0' into develop | Fusiona formalmente la versión 2.1.0 en la rama develop para su posterior promoción a main. | 29/11/2026 |
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+En esta sección se presentan las evidencias de ejecución de la solución web desarrollada en **Vue 3**, **PrimeVue** y **ASP.NET Core (.NET 10)** correspondiente al Sprint 4. Se destacan las interfaces de autenticación, administración de cuentas y navegación restringida por perfiles, operando en vivo sobre la nube de **Amazon Web Services (AWS Amplify)** conectada al backend RESTful en **Render**:
+
+1. **Pantalla de Inicio de Sesión y Autenticación Centralizada (`LoginView` & `AuthShell`):**
+   * El usuario accede al formulario de autenticación seguro donde ingresa su nombre de usuario o correo electrónico y su contraseña. La interfaz incluye validación de campos en tiempo real y permite seleccionar el rol de acceso deseado (`ClinicTherapist`, `AmputeePatient`, `OrthopedicTechnician`). Al autenticarse satisfactoriamente, el cliente recibe el token JWT firmado por el backend, almacena el estado de sesión en Pinia y redirige al usuario hacia el portal correspondiente.
+
+2. **Aprovisionamiento y Registro de Cuentas Clínicas (`ClinicalAccountManagementView`):**
+   * Vista administrativa que permite al personal de la clínica registrar nuevos fisioterapeutas y emitir credenciales vinculadas para pacientes. Permite visualizar el listado de usuarios creados, alternar su estado entre activo e inactivo con un solo clic, y eliminar accesos cuando sea requerido, garantizando el aislamiento de datos por clínica.
+
+3. **Control de Acceso Basado en Roles (RBAC) y Pantalla de Acceso Denegado (`AccessDeniedView`):**
+   * Mecanismo de seguridad que intercepta las transiciones de ruta en Vue Router. Si un usuario con rol de `AmputeePatient` intenta ingresar a una ruta administrativa de clínica (ej. `/clinic/monitoring` o `/billing`), la guarda de navegación cancela la petición y lo redirige automáticamente a la vista `/auth/access-denied`, mostrando un mensaje claro de denegación de privilegios sin comprometer la sesión.
+
+4. **Portal del Paciente Rehidratado con Identidad IAM (`PatientPortal`):**
+   * Visualización del panel "Mi Día", rutinas de rehabilitación, telemetría biomecánica e historial de marcha en tema clínico claro. Toda la información presentada se encuentra estrictamente filtrada por el `PatientId` asociado a la cuenta autenticada, garantizando privacidad médica y trazabilidad de ejercicios terapéuticos.
+
+**Enlaces de Ejecución Pública en Producción:**
+
+* **Aplicación Web Desplegada en AWS Amplify (Producción Oficial Sprint 4):** https://main.d1q6zplpzr1dfw.amplifyapp.com
+* **Landing Page Desplegada en GitHub Pages:** <https://upc-pre-202620-1asi0730-8155-seniorsip.github.io/SeniorsInProcess-Prothia-LandingPage/>
+* **Backend RESTful Web Services y Documentación Scalar en Render:** https://prothia-backend.onrender.com/
+
+**Capturas de Ejecución de la Web Application (Módulo IAM y Portales):**
+
+*Figura. Vista de inicio de sesión con layout AuthShell y selección de perfil en la aplicación desplegada en AWS Amplify.*
+
+![Inicio de sesion](../assets/iam1.png)
+
+
+*Figura. Dashboard principal del paciente (Mi Día) con sincronización de rutinas diarias y ejercicios asignados.*
+
+![Dashboard principal](../assets/midia.png)
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 4 se completó la especificación y documentación OpenAPI de los servicios web del **Bounded Context Identity & Access Management (IAM)**, expuestos de manera interactiva a través de **Scalar / OpenAPI** en la dirección base https://prothia-backend.onrender.com/.
+
+A continuación, se presenta la tabla detallada de endpoints implementados para el contexto IAM:
+
+| HTTP Verb | Syntax (Endpoint) | Descripción de la Acción | Parámetros / Request Body | Ejemplo de Respuesta (Response) y Explicación |
+| :---: | :--- | :--- | :--- | :--- |
+| `POST` | `/api/v1/authentication/sign-up` | Registra una nueva cuenta de usuario en el sistema con credenciales seguras. | **Body (JSON):**<br>`{ "username": "dr.claudio", "password": "SecurePassword123!", "role": "ClinicTherapist" }` | **Status 201 Created:**<br>`{ "id": 14, "username": "dr.claudio", "role": "ClinicTherapist", "token": "eyJhbGciOiJIUzI1Ni..." }`<br>*Explicación:* Retorna los datos del usuario creado junto con el token Bearer emitido. Ante nombre de usuario duplicado, retorna `409 Conflict` con formato RFC 9457 `ProblemDetails`. |
+| `POST` | `/api/v1/authentication/sign-in` | Autentica a un usuario existente validando su hash BCrypt y genera un token JWT. | **Body (JSON):**<br>`{ "username": "dr.claudio", "password": "SecurePassword123!" }` | **Status 200 OK:**<br>`{ "id": 14, "username": "dr.claudio", "role": "ClinicTherapist", "token": "eyJhbGciOiJIUzI1Ni..." }`<br>*Explicación:* Retorna credenciales de sesión y token JWT con validez de 7 días. Si la contraseña no coincide, responde `401 Unauthorized`. |
+| `GET` | `/api/v1/users` | Recupera el listado de usuarios registrados en el sistema (requiere rol administrativo o clínico). | **Header:** `Authorization: Bearer <token>` | **Status 200 OK:**<br>`[ { "id": 14, "username": "dr.claudio", "role": "ClinicTherapist", "isActive": true }, { "id": 15, "username": "paciente.carlos", "role": "AmputeePatient", "isActive": true } ]`<br>*Explicación:* Array con resumen de cuentas activas del sistema. |
+| `GET` | `/api/v1/users/{id}` | Obtiene los detalles de una cuenta de usuario específica por su identificador. | **Path:** `id` (int)<br>**Header:** `Authorization: Bearer <token>` | **Status 200 OK:**<br>`{ "id": 14, "username": "dr.claudio", "role": "ClinicTherapist", "isActive": true, "createdAt": "2026-11-24T18:22:00Z" }`<br>*Explicación:* Información detallada del usuario. Si no existe, retorna `404 Not Found` bajo RFC 9457. |
+| `POST` | `/api/v1/users/patient-account` | Aprovisiona una cuenta de acceso para un paciente en tratamiento, asociando su `PatientId`. | **Header:** `Authorization: Bearer <token>`<br>**Body (JSON):**<br>`{ "patientId": 3, "username": "paciente.carlos", "initialPassword": "TempPassword456!" }` | **Status 201 Created:**<br>`{ "userId": 15, "patientId": 3, "username": "paciente.carlos", "role": "AmputeePatient", "isActive": true }`<br>*Explicación:* Vincula el expediente clínico con una identidad IAM activa. Si ya posee cuenta, retorna `409 Conflict`. |
+
+**Commits de Documentación en Backend:**
+* `cd50192`: `feat(iam): add JWT authentication configuration and update README`
+* `9c2e17d`: `feat(iam): update README with user roles and account provisioning details`
+* **URL del Repositorio Backend:** https://github.com/upc-pre-202620-1asi0730-8155-SeniorsIP/SeniorsInProcess-Prothia-Backend
+
+*Figura 18. Interfaz interactiva de Scalar / OpenAPI en Render evidenciando los endpoints del Bounded Context IAM (`/api/v1/authentication` y `/api/v1/users`).*
+
+![Scalar interfaz](../assets/scalar1.png)
+
+![Scalar interfaz](../assets/scalar2.png)
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Esta sección documenta detalladamente el proceso de despliegue continuo de la aplicación web en **Amazon Web Services (AWS Amplify)**, contrastándolo y complementándolo con las configuraciones previas de la solución (**Firebase Hosting**, **Render** y **GitHub Pages**).
+
+##### Proceso de Despliegue en AWS Amplify (Sprint 4)
+
+1. **Selección del Proveedor de Código Fuente (GitHub en AWS Amplify):**
+   * En la consola de administración de **AWS Amplify** (Región `us-east-1`, ID de cuenta `4088-6982-4726`), se seleccionó la opción **Crear nueva aplicación** y se eligió **GitHub** como proveedor de control de versiones gestionado. Esto vinculó los permisos de lectura mediante OAuth con la organización `upc-pre-202620-1asi0730-8155-SeniorsIP`.
+
+*Figura. Selección del proveedor de código fuente GitHub en la consola de AWS Amplify.*
+
+![AWS](../assets/aws1.png)
+
+2. **Vinculación de Repositorio y Rama de Producción:**
+   * Se seleccionó de la lista de repositorios autorizados el proyecto `upc-pre-202620-1asi0730-8155-SeniorsIP/SeniorsInProcess-Prothia-Frontend` y se configuró la rama `main` como rama principal de compilación y despliegue automático.
+
+*Figura. Selección del repositorio SeniorsInProcess-Prothia-Frontend y la rama main en AWS Amplify.*
+
+![AWS2](../assets/aws2.png)
+
+3. **Configuración de la Aplicación y Pipeline de Compilación:**
+   * AWS Amplify detectó automáticamente el marco de trabajo Vite/Vue 3. Se asignó como nombre de aplicación `SeniorsInProcess-Prothia-Frontend`, con el comando de compilación `npm run build` y el directorio de salida `dist`. En la configuración avanzada se inyectaron las variables de entorno de producción (`VITE_API_BASE_URL` apuntando al backend en Render) y se verificó el archivo de especificación YAML.
+
+*Figura. Configuración de parámetros de compilación y directorio de salida dist en AWS Amplify.*
+
+![AWS3](../assets/aws3.png)
+
+4. **Verificación de Despliegue Exitoso y Dominio de Producción:**
+   * AWS Amplify ejecutó las fases de Aprovisionamiento (Provision), Compilación (Build), Despliegue (Deploy) y Verificación (Verify). Se generó el identificador único de aplicación `d1q6zplpzr1dfw` y el dominio público seguro con certificado SSL/TLS administrado: `https://main.d1q6zplpzr1dfw.amplifyapp.com`. Asimismo, se activó la compilación automática para que cada confirmación fusionada en `main` se publique instantáneamente sin tiempo de inactividad.
+
+*Figura. Panel de control de AWS Amplify evidenciando la aplicación en producción bajo la URL https://main.d1q6zplpzr1dfw.amplifyapp.com.*
+
+![AWS4](../assets/aws4.png)
+
+5. **Reglas de Reescritura para Single Page Application (SPA):**
+   * Para asegurar que Vue Router resuelva rutas directas (como `/auth/login`, `/clinic/accounts` o `/patient/my-day`) sin generar errores 404 al refrescar el navegador, se configuró en **Hosting → Rewrites and redirects** la regla de reescritura que redirige cualquier solicitud que no coincida con un archivo estático hacia `/index.html` con código de estado HTTP 200.
+
+6. **Integración CORS con el Backend RESTful en Render:**
+   * En el backend de `Prothia.API` desplegado en Render, se actualizó la variable de entorno `Cors__AllowedOrigins` para incluir el nuevo dominio de AWS Amplify:
+     `https://main.d1q6zplpzr1dfw.amplifyapp.com,https://prothia-web-app-7003f.web.app,https://upc-pre-202620-1asi0730-8155-seniorsip.github.io`
+     Esto permitió que la Web Application consuma de forma segura todos los endpoints del backend en Render sin bloqueos de origen cruzado.
+
+##### Cuadro Comparativo y Trazabilidad de Despliegues de la Solución
+
+En conformidad con lo requerido sobre documentar tanto el nuevo despliegue como sus configuraciones previas, se resume a continuación el estado operativo de toda la infraestructura cloud del proyecto:
+
+| Componente | Plataforma de Despliegue | URL de Producción | Rol en la Arquitectura | Iteración de Implementación |
+| :--- | :--- | :--- | :--- | :---: |
+| **Frontend Web Application (Actual)** | **AWS Amplify** (Amazon Web Services) | <https://main.d1q6zplpzr1dfw.amplifyapp.com> | Entorno principal de producción con CDN global de Amazon CloudFront y pipeline CI/CD. | **Sprint 4 (Hito actual)** |
+| **Frontend Web Application (Previa)** | **Firebase Hosting** (Google Cloud Platform) | <https://prothia-web-app-7003f.web.app/> | Entorno previo de respaldo y verificación cruzada para la SPA en Vue 3. | Sprints 2 y 3 |
+| **Backend Web Services** | **Render** (Cloud Application Platform) | <https://prothia-backend.onrender.com/> | Alojamiento del RESTful API en ASP.NET Core (.NET 10) con auto-deploy y documentación Scalar. | Sprints 3 y 4 |
+| **Base de Datos Relacional** | **MySQL Server Cloud** | Puerto `3306` (gestión via MySQL Workbench) | Persistencia relacional de los 8 Bounded Contexts bajo esquemas pluralizados snake_case. | Sprints 3 y 4 |
+| **Landing Page Institucional** | **GitHub Pages** | <https://upc-pre-202620-1asi0730-8155-seniorsip.github.io/SeniorsInProcess-Prothia-LandingPage/> | Portal estático informativo y de captación pública con soporte bilingüe (i18n). | Sprints 1, 2, 3 y 4 |
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4, el equipo **SeniorsInProcess** mantuvo una dinámica de trabajo altamente colaborativa, coordinada y transparente, apalancándose en la metodología ágil Scrum y en los estándares de ingeniería de software establecidos. El trabajo se distribuyó de forma equitativa entre la implementación de backend (.NET 10), frontend (Vue 3 / PrimeVue), configuración cloud (AWS Amplify) y documentación técnica.
+
+A continuación, se resume la participación y aportes específicos de cada miembro del equipo durante el Sprint 4:
+
+| Integrante | Usuario GitHub | Rol / Foco Principal en Sprint 4 | Ramas Trabajadas | Resumen de Aportes Técnicos en el Sprint 4 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Salcedo Correa, Carlos Matthew** | `Matthewnhfe` / `Ch1L1` | Liderazgo Técnico IAM & Cloud Deployment | `feature/iam`, `feature/iam-core-architecture`, `feature/iam-auth-views-and-accounts`, `feature/patient-and-technician-portals`, `feature/clinical-modules-and-messaging`, `feature/i18n-iam-and-clinical-translations`, `release/v2.1.0` | Lideró la implementación integral de punta a punta del Bounded Context IAM: modelado del agregado `User`, servicios criptográficos (`BCrypt`, `TokenService` JWT), controladores de autenticación (`AuthenticationController`), endpoints de aprovisionamiento de pacientes y directivas de seguridad en backend. En frontend, desarrolló la arquitectura base de IAM, Pinia store, layout `AuthShell`, vistas `LoginView`, `AccessDeniedView` y `ClinicalAccountManagementView`, e implementó el pipeline de despliegue continuo en **AWS Amplify** configurando las reglas de reescritura SPA y la liberación de la versión `v2.1.0`. |
+| **Patricio Farias, Ana Camila** | `anacamilapatricio-sketch` / `anc-f4` | Product Owner & Coordinación de Módulos Clínicos | `feature/prescriptions`, `feature/communication`, `feature/i18n-iam-and-clinical-translations` | Coordinó la alineación de las historias de usuario de IAM con los perfiles clínicos; actualizó los controladores de prescripción médica y mensajería para restringir operaciones al ID del terapeuta autenticado; supervisó la traducción multilingüe (ES/EN) de los nuevos módulos de cuenta y colaboró en la elaboración del informe técnico y validaciones. |
+| **Checa Burga, Oscar Diego** | `OscarCheca` | Arquitectura de Datos & Documentación OpenAPI | `feature/patients`, `feature/iam` | Supervisó la consistencia del modelo de datos en MySQL para la tabla `users` y `user_audits`; colaboró en la implementación de consultas por ID de profesional clínico en el contexto Patients; validó la documentación interactiva en Scalar/OpenAPI asegurando el cumplimiento del estándar RFC 9457 `ProblemDetails` y lideró la revisión del reporte. |
+| **Dextre Flores, Leonardo Felix** | `Leo-dex45` | Soporte Cloud Infrastructure & Módulos Transaccionales | `feature/workshop`, `feature/billing`, `feature/iam` | Colaboró en la configuración del despliegue en AWS Amplify y en la actualización de políticas CORS del backend en Render; verificó el reinicio de sesión y el aislamiento por clínica en los stores de Billing y Workshop; y apoyó en las pruebas de regresión y validación de navegación en producción. |
+| **Barrenechea Bustamante, Rafael Andre** | `yafussssss` / `Rafael1231312331` | Aseguramiento de Calidad & Mensajería Clínica | `feature/communication`, `feature/iam` | Ejecutó pruebas funcionales y de seguridad sobre los flujos de inicio de sesión y control de acceso por roles; validó que los mensajes clínicos se mantuvieran aislados por la identidad del paciente autenticado; y apoyó en la redacción de evidencias de ejecución para el Sprint Review. |
+
+**Flujo de Ramificación GitFlow y Gestión de Versiones:**
+* **Ramas de Funcionalidad (`feature/*`):** Se crearon ramas específicas para cada componente (`feature/iam`, `feature/iam-core-architecture`, `feature/iam-auth-views-and-accounts`, `feature/clinical-modules-and-messaging`, `feature/patient-and-technician-portals`, `feature/i18n-iam-and-clinical-translations`).
+* **Integración y Pull Requests:** Todo el código fue integrado mediante Pull Requests hacia la rama `develop`, requiriendo revisión y aprobación cruzada antes del merge.
+* **Rama de Lanzamiento (`release/v2.1.0`):** Se generó la rama de release para consolidar versiones de paquetes, registrar notas de versión en `CHANGELOG.md` e integrar la versión candidata hacia `develop` y `main`.
+* **Despliegue a Producción (`main`):** La fusión hacia `main` desencadenó automáticamente el auto-deploy en AWS Amplify para el frontend y en Render para el backend.
+
+**Estructura de Analíticos de Contribución en GitHub (Insights / Contributors):**
+
+A continuación se reserva la estructura para incorporar las capturas de analíticos de colaboración de GitHub Insights del Sprint 4:
+
+![Insight backend](../assets/insight4.png)
+
