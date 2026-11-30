@@ -99,7 +99,7 @@ En el frontend, se emplea Vue.js como framework principal, implementando una arq
 
 #### Alineación con guías de estilo estándar
 
-La estructura y nomenclatura utilizadas en Prothia siguen convenciones reconocidas como la Vue Style Guide y lineamientos generales de HTML/CSS. Además, el uso del inglés en identificadores, clases y funciones garantiza coherencia en el trabajo colaborativo, simplifica la integración con librerías externas y favorece la comprensión del código por parte de equipos internacionales.
+La estructura y nomenclatura utilizadas en Prothia siguen convenciones reconocidas como la Vue Style Guide y lineamientos generales de HTML/CSS. Además, el uso del inglés en identificadores, clases y funciones garantiza coherencia en el trabajo colaborativo, simplifica la integración con bibliotecas externas y favorece la comprensión del código por parte de equipos internacionales.
 
 ### 5.1.4. Software Deployment Configuration
 
@@ -246,7 +246,7 @@ El equipo implementó la configuración oficial de despliegue para la Web Applic
 * **ID de la Aplicación en AWS:** `d1q6zplpzr1dfw`
 * **Rama de Producción:** `main` (Compilación automática activa)
 * **Región de AWS:** Estados Unidos (Norte de Virginia) `us-east-1`
-* **Cuenta de AWS:** `u202421065@upc.edu.pe` (ID de cuenta: `4088-6982-4726`)
+* **Cuenta de AWS:** `u202421065@upc.edu.pe` 
 * **Stack Tecnológico:** Vue 3, Vite, PrimeVue (Material Theme), Pinia, Vue Router, Axios, vue-i18n
 * **Plataforma de Despliegue:** AWS Amplify Hosting
 

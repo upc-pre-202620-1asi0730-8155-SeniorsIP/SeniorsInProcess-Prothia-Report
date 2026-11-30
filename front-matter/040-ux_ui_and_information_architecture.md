@@ -157,7 +157,7 @@ Una vez realizada la búsqueda, los resultados se mostrarán de forma estructura
 
 Para el sistema de navegación otorgamos libertad y facilidad al usuario dentro de la plataforma con diversas interfaces de navegación:
 
-***PRIMERA NAVEGACIÓN:*** Acceso a apartados para cada tipo de usuario, herramientas de registro y cambio de idioma. Este navegador global se encuentra fijado en la parte superior de la pantalla (*sticky header*), permitiendo que el visitante pueda acceder en todo momento a las funciones y secciones principales del sitio (Home, The Challenge, Solutions, Features, Plans, About Us, FAQ, Contact), alternar el idioma (EN / ES) e interactuar directamente con el botón de registro (Register Now) sin la necesidad de hacer scroll de retorno.
+***PRIMERA NAVEGACIÓN:*** Acceso a las secciones para cada tipo de usuario, herramientas de registro y cambio de idioma. Este navegador global se encuentra fijado en la parte superior de la pantalla (*sticky header*), permitiendo que el visitante pueda acceder en todo momento a las funciones y secciones principales del sitio (Home, The Challenge, Solutions, Features, Plans, About Us, FAQ, Contact), alternar el idioma (EN / ES) e interactuar directamente con el botón de registro (Register Now) sin la necesidad de hacer scroll de retorno.
 
 ![Primera Navegacion](../assets/Primera-Navegacion.png)
 
