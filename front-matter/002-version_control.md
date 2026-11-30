@@ -2,6 +2,11 @@
 
  | Versión | Fecha | Autor | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
+| 4.0 | 2026/11/20 | Ana Camila Patricio Farias | Adición de las secciones 5.2.4.1 a 5.2.4.3 correspondientes a la planificación y backlog del Sprint 4. |
+| 4.1 | 2026/11/26 | Carlos Matthew Salcedo | Integración de las secciones 5.2.4.4 a 5.2.4.7 con las evidencias técnicas del Bounded Context IAM y el despliegue del frontend en AWS Amplify. |
+| 4.2 | 2026/11/29 | Leonardo Felix Dextre Flores | Actualización de la sección 5.1.4 (Deployment Configuration con AWS y configuraciones previas), adición de 5.2.4.8 (Collaboration Insights) y revisión general de entrega. |
+| 4.3 | 2026/11/30 | Oscar Diego Checa Burga | Actualización integral de las Conclusiones contrastando las hipótesis iniciales de Lean UX frente a los resultados finales del ciclo de vida. |
+| 4.4 | 2026/11/30 | Tomas Homola | Actualización de las recomendacion y las referencias bibliograficas. |
 | 3.0 | 2026/11/01 | Ana Camila Patricio Farias | Adición de la sección 5.3 y correcciones en el capítulo II |
 | 3.1 | 2026/11/08 | Leonardo Felix Dextre Flores | Integración de la sprint 3 y correcciones en el capítulo IV |
 | 3.2 | 2026/11/05 | Oscar Diego Checa Burga | Integracion de la sección 5.3.1 correspondiente al Validation interview y aporte en el video about the team|
