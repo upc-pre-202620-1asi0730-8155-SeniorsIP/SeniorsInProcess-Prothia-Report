@@ -237,6 +237,121 @@ firebase deploy --only hosting -m "deploy: release frontend v1.x with integrated
 ![Evidencia de publicación en Firebase Hosting](../assets/firebase.png)
 
 ---
+#### Despliegue en AWS Amplify
+
+El equipo implementó la configuración oficial de despliegue para la Web Application en **AWS Amplify Hosting** (Amazon Web Services), aprovechando su infraestructura serverless con red global de distribución de contenido (Amazon CloudFront), aprovisionamiento automático de certificados SSL/TLS, reglas de reescritura para Single Page Applications y canalización de Integración y Despliegue Continuo (CI/CD) vinculada al repositorio de GitHub.
+
+* **Repositorio GitHub:** [upc-pre-202620-1asi0730-8155-SeniorsIP/SeniorsInProcess-Prothia-Frontend](https://github.com/upc-pre-202620-1asi0730-8155-SeniorsIP/SeniorsInProcess-Prothia-Frontend)
+* **URL Pública de Producción:** <https://main.d1q6zplpzr1dfw.amplifyapp.com>
+* **ID de la Aplicación en AWS:** `d1q6zplpzr1dfw`
+* **Rama de Producción:** `main` (Compilación automática activa)
+* **Región de AWS:** Estados Unidos (Norte de Virginia) `us-east-1`
+* **Cuenta de AWS:** `u202421065@upc.edu.pe` (ID de cuenta: `4088-6982-4726`)
+* **Stack Tecnológico:** Vue 3, Vite, PrimeVue (Material Theme), Pinia, Vue Router, Axios, vue-i18n
+* **Plataforma de Despliegue:** AWS Amplify Hosting
+
+###### Prerrequisitos de Entorno
+
+1. **Acceso a Consola AWS:** Cuenta institucional activa con privilegios para aprovisionar aplicaciones en AWS Amplify.
+2. **Autorización OAuth con GitHub:** Vinculación de permisos de lectura entre AWS Amplify y la organización pública `upc-pre-202620-1asi0730-8155-SeniorsIP`.
+3. **Entorno de Construcción Local y Remoto:** Node.js 18.x o 20.x con soporte para Vite bundler y dependencias de Vue 3.
+
+###### Configuración Paso a Paso en la Consola de AWS Amplify
+
+A continuación, se detalla el procedimiento técnico ejecutado en AWS Amplify para configurar el despliegue de la Web Application:
+
+**Paso 1: Selección del proveedor de código fuente (GitHub)**
+* En la consola de AWS Amplify, se seleccionó **Todas las aplicaciones → Crear nueva aplicación**.
+* Dentro de la pantalla **Comience a crear con Amplify**, en la sección **Desplegar su aplicación**, se seleccionó **GitHub** como proveedor de Git entre las alternativas disponibles (BitBucket, CodeCommit, GitLab o Despliegue sin Git).
+* Se presionó **Siguiente** para iniciar la autenticación y validación de permisos de lectura sobre los repositorios de la organización.
+
+*Figura. Selección del proveedor Git (GitHub) en AWS Amplify.*
+
+![AWS1](../assets/aws1.png)
+
+**Paso 2: Conexión de repositorio y selección de ramificación de despliegue**
+* En el formulario **Agregar repositorio y ramificación**, se seleccionó de la lista desplegable el repositorio: `upc-pre-202620-1asi0730-8155-SeniorsIP/SeniorsInProcess-Prothia-Frontend`.
+* En el campo **Seleccionar ramificación**, se especificó la rama de producción `main`.
+* Se mantuvo desmarcada la opción *Mi aplicación es un Monorepo*, dado que el repositorio concentra exclusivamente el código fuente de la SPA frontend.
+
+*Figura. Selección del repositorio de la startup y la rama main en AWS Amplify.*
+
+![AWS2](../assets/aws2.png)
+
+**Paso 3: Configuración de la aplicación, detección de framework y especificación de compilación**
+* En la pantalla **Configuración de la aplicación**:
+  * **Nombre de la aplicación:** Se asignó `SeniorsInProcess-Prothia-Frontend`.
+  * **Detección de Marco:** AWS Amplify reconoció automáticamente el marco de trabajo **Vue.js** empacado con **Vite**.
+  * **Comando de compilación:** Se estableció `npm run build`.
+  * **Directorio de salida:** Se configuró `dist` como carpeta de artefactos estáticos generados.
+* En **Configuración avanzada**, se configuraron las variables de entorno de compilación, inyectando `VITE_API_BASE_URL` apuntando al backend RESTful en Render: `https://prothia-backend.onrender.com/api/v1`.
+* La especificación de construcción resultante (`amplify.yml`) define las fases de instalación (`npm ci`), compilación y caché de dependencias:
+
+```yaml
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci
+    build:
+      commands:
+        - npm run build
+  artifacts:
+    baseDirectory: dist
+    files:
+      - '**/*'
+  cache:
+    paths:
+      - node_modules/**/*
+```
+
+*Figura. Ajustes de compilación, framework detectado y directorio dist en AWS Amplify.*
+
+![AWS3](../assets/aws3.png)
+
+**Paso 4: Finalización del despliegue, asignación de App ID y dominio de producción**
+* Se revisaron los parámetros y se pulsó **Guardar e implementar**. AWS Amplify ejecutó de forma automatizada las cuatro fases del ciclo de publicación: Aprovisionamiento (Provision), Compilación (Build), Despliegue (Deploy) y Verificación (Verify).
+* Como resultado del despliegue exitoso:
+  * Se asignó el identificador de aplicación único: `d1q6zplpzr1dfw`.
+  * Se generó la URL pública de producción segura: `https://main.d1q6zplpzr1dfw.amplifyapp.com`.
+  * Se activó la **Compilación automática**, vinculando cada nuevo Pull Request fusionado en `main` a un despliegue continuo automático sin interrupción del servicio.
+
+*Figura. Información general de la aplicación desplegada en AWS Amplify con su identificador y dominio.*
+
+![AWS4](../assets/aws4.png)
+
+###### Configuración de Reglas de Reescritura y Redirección (SPA Routing en AWS Amplify)
+
+Para garantizar que el enrutador del lado del cliente (**Vue Router** en modo HTML5 History) resuelva correctamente las rutas anidadas y profundas (por ejemplo `/auth/login`, `/auth/access-denied`, `/clinic/monitoring`, `/patient/my-day`, `/workshop/fleet`) y evitar que el servidor web retorne un error HTTP 404 al recargar el navegador (F5), se configuró en **AWS Amplify → Configuración de la aplicación → Reescrituras y redirecciones (Rewrites and redirects)** la siguiente regla:
+
+| Dirección de origen (Source address) | Dirección de destino (Target address) | Código de estado (Type) |
+| :--- | :--- | :---: |
+| `</^[^.]+$|\.(?!(css|gif|ico|jpg|js|png|txt|svg|woff|woff2|ttf|map|json)$)([^.]+$)/>` | `/index.html` | `200 (Rewrite)` |
+
+Esta regla instruye al CDN de CloudFront que cualquier petición cuya ruta no corresponda a un archivo estático existente (imágenes, CSS, scripts, fuentes) sea servida mediante el archivo raíz `index.html` con estado 200, delegando el control de la navegación a Vue Router.
+
+###### Configuración de Políticas de CORS en el Backend RESTful (Render)
+
+Para habilitar la comunicación fluida y segura entre el frontend alojado en AWS Amplify y el backend RESTful alojado en Render, se actualizó la variable de entorno `Cors__AllowedOrigins` en el Web Service de Render, admitiendo explícitamente el nuevo origen de producción:
+
+```text
+Cors__AllowedOrigins = https://main.d1q6zplpzr1dfw.amplifyapp.com,https://prothia-web-app-7003f.web.app,https://upc-pre-202620-1asi0730-8155-seniorsip.github.io
+```
+
+Esto garantiza que las solicitudes de autenticación (`POST /api/v1/authentication/sign-in`), registro y consumo de los 8 Bounded Contexts incluyan las cabeceras `Access-Control-Allow-Origin` adecuadas sin bloqueos de navegador.
+
+###### Verificación Post-Despliegue en AWS Amplify
+
+| Criterio de Verificación | Resultado Observado en Producción |
+| :--- | :--- |
+| **Disponibilidad y Certificado SSL** | Carga inmediata bajo protocolo HTTPS seguro con certificado TLS emitido por Amazon Trust Services en `https://main.d1q6zplpzr1dfw.amplifyapp.com`. |
+| **Resolución de Rutas SPA** | Acceso directo y recarga (F5) en rutas profundas (`/clinic/monitoring`, `/patient/my-day`, `/auth/login`, `/auth/access-denied`) sin errores 404. |
+| **Conectividad con Backend REST** | Consumo exitoso de los endpoints en `https://prothia-backend.onrender.com/api/v1` sin bloqueos de CORS. |
+| **Persistencia de Sesión IAM** | Almacenamiento y rehidratación del token JWT en `localStorage` y persistencia en Pinia store. |
+| **Internacionalización (i18n)** | Conmutación instantánea entre español e inglés de las nuevas vistas de autenticación y portales. |
+| **Diseño Responsivo** | Adaptación visual de los componentes PrimeVue en resoluciones de escritorio, tabletas y teléfonos inteligentes. |
+---
 
 #### 5.1.4.3. Backend Deployment Configuration 
 
