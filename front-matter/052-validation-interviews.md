@@ -297,7 +297,7 @@ El video *About-the-Product* de Prothia presenta de manera ejecutiva y promocion
 * **Título del archivo de video:** `upc-pre-202620-1asi0730-8155-SeniorsInProcess-about-the-product-sprint-3.mp4`
 * **Duración (Timing):** 01:24 (1 minuto con 24 segundos)
 * **URL en Microsoft Stream:** https://shorturl.at/6eDpm
-* **URL en YouTube (Incrustado en el Landing Page):** https://youtu.be/kC9kLyM71bk
+* **URL en YouTube (Incrustado en el Landing Page):** https://youtu.be/dsDBmWtNhYM
 
 #### Pauta de Secuencias de Contenido (Timings del Video de 1:24)
 | Inicio (`mm:ss`) | Fin (`mm:ss`) | Sección / Secuencia de Contenido | Descripción en el Video |
